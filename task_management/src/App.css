@@ -1,0 +1,100 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: white; /* خلفية بيضاء للصفحة */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.App {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.statusLine {
+  background-color: #f9f9f9; /* خلفية خفيفة لكل عمود */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.statusLine h3 {
+  margin-top: 0;
+  color: #444;
+}
+
+.task {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  margin: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.collapsedTask {
+  opacity: 0.7;
+}
+
+.input {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.urgencyLabels {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.urgencyLabels label {
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+}
+
+.low.selected {
+  background-color: #d4edda;
+  border-color: #28a745;
+}
+
+.medium.selected {
+  background-color: #fff3cd;
+  border-color: #ffc107;
+}
+
+.high.selected {
+  background-color: #f8d7da;
+  border-color: #dc3545;
+}
+
+.button {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.addTask {
+  background-color: #007bff;
+  color: white;
+}
+
+.moveTask {
+  background-color: #6c757d;
+  color: white;
+}
+
+.delete {
+  background-color: #dc3545;
+  color: white;
+}
